@@ -12,3 +12,7 @@ Simple Elixir greeter application used as a Foundry test target.
 ## Structure
 - `lib/greeter.ex` — Main greeter module
 - `test/greeter_test.exs` — Tests
+
+## Reuse first
+
+Before adding code, tables or concepts, first check whether existing code can be reused or removed, or concepts condensed. Prefer extending what already exists over building parallel copies. Report net lines added or removed in the PR description. (See `.cursor/rules/reuse-first.mdc`.)
