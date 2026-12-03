@@ -1,0 +1,1 @@
+{application,greeter,[{modules,['Elixir.Greeter']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"greeter"},{registered,[]},{vsn,"0.1.0"}]}.

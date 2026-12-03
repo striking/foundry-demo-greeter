@@ -8,4 +8,12 @@ defmodule GreeterTest do
   test "hello/1 works with different names" do
     assert Greeter.hello("Elixir") == "Hello, Elixir!"
   end
+
+  test "goodbye/1 bids farewell by name" do
+    assert Greeter.goodbye("world") == "Goodbye, world!"
+  end
+
+  test "goodbye/1 works with different names" do
+    assert Greeter.goodbye("Elixir") == "Goodbye, Elixir!"
+  end
 end
